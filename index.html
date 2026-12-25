@@ -231,12 +231,12 @@ body[data-theme="dark"] .theme-icon-moon{display:none}
 .a-card li{padding:6px 0 6px 20px;position:relative}
 .a-card li::before{content:"";position:absolute;left:0;top:14px;width:8px;height:8px;border:1.5px solid var(--gold-soft);border-radius:2px;transform:rotate(45deg)}
 .a-card b{color:var(--text);font-weight:700}
-.stats-band{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:24px;overflow:hidden;margin-top:64px}
-.stat{background:var(--surface);padding:34px 26px;text-align:center;transition:background-color .3s ease}
+.stats-band{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:20px;overflow:hidden;margin-top:44px}
+.stat{background:var(--surface);padding:22px 20px;text-align:center;transition:background-color .3s ease}
 .stat:hover{background:var(--surface-2)}
 .stat strong{display:block;font-family:var(--serif);font-size:clamp(2.2rem,3.4vw,3rem);font-weight:700;color:var(--accent);line-height:1}
 .stat strong .suffix{color:var(--gold)}
-.stat span{display:block;font-size:12.5px;color:var(--muted);margin-top:10px;line-height:1.5}/* ---------- afisha ---------- */
+.stat>span{display:block;font-size:12.5px;color:var(--muted);margin-top:8px;line-height:1.45}/* ---------- afisha ---------- */
 .afisha-panel{position:relative;border-radius:32px;background:linear-gradient(150deg,var(--surface-2),var(--surface) 60%);border:1px solid var(--line);padding:44px;box-shadow:var(--shadow);overflow:hidden}
 .afisha-panel::before{content:"";position:absolute;width:340px;height:340px;right:-140px;top:-160px;border-radius:50%;background:radial-gradient(circle,var(--gold-tint),transparent 70%);opacity:.8;pointer-events:none}
 .afisha-panel>*{position:relative}
@@ -434,7 +434,7 @@ body>footer{border-top:1px solid var(--line);background:var(--surface-2);padding
   .timeline::before{left:37px}
   .services{grid-template-columns:1fr}
   .stats-band{grid-template-columns:1fr 1fr}
-  .stat{padding:24px 14px}
+  .stat{padding:18px 12px}
   .banner-masonry{columns:1}
   .quote-band{padding:70px 0}
   .map-card{flex-direction:column;align-items:flex-start}
@@ -475,8 +475,8 @@ try{
         <defs><linearGradient id="bmG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a7d57"/><stop offset="1" stop-color="#154a33"/></linearGradient></defs>
         <rect x="3" y="3" width="42" height="42" rx="13" fill="url(#bmG)"/>
         <rect x="6.5" y="6.5" width="35" height="35" rx="10" fill="none" stroke="#e9c46a" stroke-opacity=".55" stroke-width="1.4"/>
-        <path d="M14 33V17c0-1 .8-1.8 1.8-1.8H23c1.7 0 3 .7 4 1.6 1-.9 2.3-1.6 4-1.6h5.2c1 0 1.8.8 1.8 1.8v16" fill="none" stroke="#f2eddd" stroke-width="2.4" stroke-linecap="round"/>
-        <path d="M27 18.5v14M14 33c0-1 .8-1.8 1.8-1.8H23c1.7 0 3 .7 4 1.6 1-.9 2.3-1.6 4-1.6h5.2c1 0 1.8.8 1.8 1.8" fill="none" stroke="#e9c46a" stroke-width="2.4" stroke-linecap="round"/>
+        <path d="M24 17.5C22.3 16.1 19.9 15.3 17.3 15.3H15.3C14.3 15.3 13.5 16.1 13.5 17.1V29.9C13.5 30.9 14.3 31.7 15.3 31.7H17.3C19.9 31.7 22.3 32.3 24 33.3C25.7 32.3 28.1 31.7 30.7 31.7H32.7C33.7 31.7 34.5 30.9 34.5 29.9V17.1C34.5 16.1 33.7 15.3 32.7 15.3H30.7C28.1 15.3 25.7 16.1 24 17.5Z" fill="none" stroke="#f2eddd" stroke-width="2.4" stroke-linecap="round"/>
+        <path d="M24 17.5v15.8M16.6 21h4.8M16.6 24.6h4.8M26.6 21h4.8M26.6 24.6h4.8" fill="none" stroke="#e9c46a" stroke-width="2.4" stroke-linecap="round"/>
         <circle cx="24" cy="13.4" r="1.6" fill="#e9c46a"/>
       </svg>
       <span class="brand-text"><strong>Пушкинская библиотека</strong><small>г. Майский • с 2006 года</small></span>
@@ -1040,8 +1040,8 @@ try{
       <svg viewBox="0 0 48 48" aria-hidden="true">
         <defs><linearGradient id="bmG2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2a7d57"/><stop offset="1" stop-color="#154a33"/></linearGradient></defs>
         <rect x="3" y="3" width="42" height="42" rx="13" fill="url(#bmG2)"/>
-        <path d="M14 33V17c0-1 .8-1.8 1.8-1.8H23c1.7 0 3 .7 4 1.6 1-.9 2.3-1.6 4-1.6h5.2c1 0 1.8.8 1.8 1.8v16" fill="none" stroke="#f2eddd" stroke-width="2.4" stroke-linecap="round"/>
-        <path d="M27 18.5v14M14 33c0-1 .8-1.8 1.8-1.8H23c1.7 0 3 .7 4 1.6 1-.9 2.3-1.6 4-1.6h5.2c1 0 1.8.8 1.8 1.8" fill="none" stroke="#e9c46a" stroke-width="2.4" stroke-linecap="round"/>
+        <path d="M24 17.5C22.3 16.1 19.9 15.3 17.3 15.3H15.3C14.3 15.3 13.5 16.1 13.5 17.1V29.9C13.5 30.9 14.3 31.7 15.3 31.7H17.3C19.9 31.7 22.3 32.3 24 33.3C25.7 32.3 28.1 31.7 30.7 31.7H32.7C33.7 31.7 34.5 30.9 34.5 29.9V17.1C34.5 16.1 33.7 15.3 32.7 15.3H30.7C28.1 15.3 25.7 16.1 24 17.5Z" fill="none" stroke="#f2eddd" stroke-width="2.4" stroke-linecap="round"/>
+        <path d="M24 17.5v15.8M16.6 21h4.8M16.6 24.6h4.8M26.6 21h4.8M26.6 24.6h4.8" fill="none" stroke="#e9c46a" stroke-width="2.4" stroke-linecap="round"/>
       </svg>
       <div><strong>МКУК «Библиотека им. А. С. Пушкина»</strong><p>г. Майского © <span id="currentYear">2026</span></p></div>
     </div>
